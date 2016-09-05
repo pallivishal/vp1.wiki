@@ -1,0 +1,8 @@
+<!--Welcome to the vp1 wiki!-->
+<html>
+<head>
+<title style="color:blue">title of page</title>
+<
+</head>
+</html>
+
